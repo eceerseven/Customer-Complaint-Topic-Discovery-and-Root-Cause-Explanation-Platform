@@ -1,0 +1,22 @@
+# created by virtualenv automatically
+
+# --- Python cache ---
+__pycache__/
+*.pyc
+
+# --- Virtual environments (Windows + general) ---
+.venv/
+venv/
+pyvenv.cfg
+Scripts/
+Lib/
+Include/
+share/
+
+# --- Env / secrets ---
+.env
+
+# --- Project outputs / data (your pipeline outputs) ---
+data/
+*.npy
+*.index
